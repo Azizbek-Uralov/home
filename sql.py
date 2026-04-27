@@ -27,9 +27,9 @@ import pymysql
 #                        employees_count int, 
 #                        establishedAt VARCHAR(50),  
 #                        monthly_expenses int)''')
-    # def InsertTb(self, name, joylashuv, capital, ishchi_soni, asoschi, xarajatlar):
-    #     self.c.execute(f'''INSERT INTO COMPANY VALUES("{name}","{joylashuv}",{capital},{ishchi_soni},"{asoschi}", {xarajatlar})''')
-    #     self.db.commit()
+#     def InsertTb(self, name, joylashuv, capital, ishchi_soni, asoschi, xarajatlar):
+#         self.c.execute(f'''INSERT INTO COMPANY VALUES("{name}","{joylashuv}",{capital},{ishchi_soni},"{asoschi}", {xarajatlar})''')
+#         self.db.commit()
 
 #     def tartiblash(self):
 #         self.c.execute('''select * from company order by name;''')
@@ -55,6 +55,9 @@ import pymysql
 # A1 = Mysql()
 # A1.CreateDb()
 # A1.createTb()
+# a = int(input("nechta malumot kiritasiz: "))
+# for i in range(a):
+#     A1.InsertTb(input("name: "), input("location: "), float(input("Capital")), int(input("Employess count: ")), input("EstablishedAt: "), input("monthly_expenses: "))
 # for i in A1.tartiblash():
 #     print(i)
 # print(end = "\n\n")    
@@ -118,6 +121,9 @@ class Mysql:
 
 oshxona = Mysql()
 oshxona.CreateTb() 
+a = int(input("Nechta malumot kiritasiz: "))
+# for i in range(a):
+#     oshxona.InsertTb(int(input("Id: ")), input("Nom: "), input("Manzil: "), int(input("maxprice: ")), int(input("Min price: ")), int(input("Employesscount: ")), int(input("Tajribasi: ")))
 for i in oshxona.info():
     print(i)
 print("boshi r bn boshlanib r bn tugaydiganlari", end = "\n\n")    
